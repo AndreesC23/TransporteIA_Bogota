@@ -1,0 +1,24 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache de pruebas
+.pytest_cache/
+.hypothesis/
+
+# Configuracion local
+.vscode/
+.env
+.env.*
+
+# Archivos temporales
+*.log
+prueba_selenium.py
+
+# Proteccion de datos ciudadanos
+datos/*.csv
